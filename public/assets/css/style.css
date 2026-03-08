@@ -1,0 +1,37 @@
+body,
+html {
+    font-size: 12px !important;
+    color: #333 !important;
+}
+
+* {
+    border-radius: 0% !important;
+}
+a{
+    text-decoration: none;
+    color: #333;
+}
+
+
+
+::placeholder {/* Firefox */
+  color: #DDD !important;
+}
+
+::-ms-input-placeholder { /* Edge 12 -18 */
+  color: #DDD !important;
+}
+
+::-ms-input-placeholder { /* Edge 12 -18 */
+    color: #DDD !important;
+    opacity: 0.5 !important;
+}
+.remove{
+    width: 120px;
+}
+required{
+    border: 1px solid #f00;
+}
+td{
+    vertical-align: middle;
+}

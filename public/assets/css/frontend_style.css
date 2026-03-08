@@ -1,0 +1,150 @@
+body {
+  background-color: #efefed;
+  color: #3f3f3f;
+  font-size: 13px !important;
+}
+*{
+  border-radius: 0% !important;
+}
+.f10 {
+  font-size: 10px;
+}
+
+.f9 {
+  font-size: 9px;
+}
+
+.container {
+  background-color: #FFF;
+  border-radius: 5px;
+}
+
+.gerp-page-title {
+  color: #636363;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  letter-spacing: -1px;
+}
+
+.gerp-color {
+  color: #5b47fb;
+  /* color: #00bfff; */
+}
+
+.btn-gerp {
+  background-color: #5b47fb;
+  color: #FFF;
+}
+
+.btn-xs {
+  background-color: #f2f2f2;
+  color: #777777;
+  font-size: 10px;
+  padding: 2px 7px 3px 7px;
+  border-radius: 2px;
+}
+
+.btn-xs:hover {
+  background-color: #5b47fb;
+  color: #FFF;
+}
+
+.btn-gerp:hover {
+  background-color: #3e0acd;
+  color: #FFF;
+}
+
+.red_border {
+  border: 1px solid #ca8b04;
+}
+
+.remove {
+  width: 130px;
+}
+
+:required {
+  box-shadow: inset 2px 0 0 0 #fbb8b1;
+}
+
+.form-control:focus {
+  box-shadow: inset 2px 0 0 0 #5b47fb;
+}
+
+select,
+input[type="file"] {
+  font-size: 12px !important;
+}
+
+input,
+textarea {
+  font-size: 14px !important;
+}
+
+.gray {
+  background-color: #ececec !important;
+}
+
+a {
+  text-decoration: none;
+}
+
+.gerpName {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  /* text-transform: lowercase; */
+  color: #5b47fb;
+  letter-spacing: -2px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.gerpName::first-letter {
+  color: #DDD;
+}
+
+.gerp {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #5b47fb;
+  letter-spacing: -2px;
+}
+
+.cCompany {
+  color: #5b47fb;
+  font-weight: 400;
+}
+
+.table {
+  font-size: 12px;
+}
+.dropdown-menu{
+  border-radius: 0%;
+  border: none;
+}
+.dropdown-item{
+  font-size: 11px;
+}
+
+/* INPUT STYLE */
+/* .formHolder {
+  background-color: #efefed;
+  padding: 30px;
+  margin-bottom: 40px;
+  --mdb-gutter-x: 1.5rem;
+  --mdb-gutter-y: 0;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: calc(var(--mdb-gutter-y)* -1);
+  margin-right: calc(var(--mdb-gutter-x)* -0.5);
+  margin-left: calc(var(--mdb-gutter-x)* -0.5);
+} */
+
+/* .dropdown-div {
+  position: absolute;
+  right: 2px;
+  padding: 20px;
+  width: 250px;
+  background-color: #FFF;
+  font-size: 13px;
+} */
